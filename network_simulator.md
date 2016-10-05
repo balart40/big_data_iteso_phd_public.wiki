@@ -43,6 +43,6 @@
 
 
 ## glossary
-* NS2: Network Simulator 2
-* TCL: Is a scripting programing language, more information [**HERE**](http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html)
-* NAM: Network animator, a Tcl/TK based animation  tool  for  viewing  network simulation traces and real world packet trace data, for more information [**HERE**](http://www.isi.edu/nsnam/ns/tutorial/nam.txt)
+* **NS2**: Network Simulator 2
+* **TCL**: Is a scripting programing language, more information [**HERE**](http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html)
+* **NAM**: Network animator, a Tcl/TK based animation  tool  for  viewing  network simulation traces and real world packet trace data, for more information [**HERE**](http://www.isi.edu/nsnam/ns/tutorial/nam.txt)
