@@ -3,7 +3,7 @@
 * **Site Map**
     * [Requirements](#requirements)
     * First demo
-    * Glossary
+    * [Glossary](glossary)
 
 <br />
 <br />
@@ -35,3 +35,14 @@
     * **OS**: Linux, ubuntu: ubuntu-14.04.1-desktop-amd64.iso
     * **NS2**: version 2.35
     * Link to install NS2 on ubuntu 14 [**HERE**](https://www.howtoforge.com/tutorial/ns2-network-simulator-on-ubuntu-14.04/#-links)
+
+<br />
+<br />
+<br />
+<br />
+
+
+## glossary
+* NS2: Network Simulator 2
+* TCL: Is a scripting programing language, more information [**HERE**](http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html)
+* NAM: Network animator, a Tcl/TK based animation  tool  for  viewing  network simulation traces and real world packet trace data, for more information [**HERE**](http://www.isi.edu/nsnam/ns/tutorial/nam.txt)
