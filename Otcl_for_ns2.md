@@ -2,7 +2,7 @@
 
 * Site Map
     * [Otcl Commands](#commands)
-    * [Otcl Links](#Links)
+    * [Otcl Links](#links)
 <br\ >
 <br\ >
 <br\ >
@@ -32,3 +32,9 @@
 * List of Commands
     * **set**
         * This command is used to assign a variable
+
+
+<br\>
+
+## links
+* http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html
