@@ -74,6 +74,19 @@ expr $x + 2      # 6 Reason:  expr receives: 4 + 2 ($x is replaced by 4)
 ```
 * Now lets review functions (procedures/subroutines)
     * **proc**
-    * 
+    * Sintax: proc   CMD-NAME    ARGS    BODY         
+    * Example
+``tcl
+proc sum {arg1 arg2} {
+      set x [expr {$arg1 + $arg2}];     
+      return $x
+}
+
+Example invocation:
+ 
+set  x   [sum   3  5]    
+set  y   [sum  $x  2]
+```
+<br\>
 ## links
 * http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html
