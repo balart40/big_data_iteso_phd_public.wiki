@@ -76,7 +76,7 @@ expr $x + 2      # 6 Reason:  expr receives: 4 + 2 ($x is replaced by 4)
     * **proc**
     * Sintax: proc   CMD-NAME    ARGS    BODY         
     * Example
-``tcl
+```tcl
 proc sum {arg1 arg2} {
       set x [expr {$arg1 + $arg2}];     
       return $x
