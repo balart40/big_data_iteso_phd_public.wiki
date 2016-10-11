@@ -3,7 +3,7 @@
 * **Site Map**
     * [Requirements](#requirements)
     * First demo
-    * oTcl quick introduction for NS2
+    * [oTcl quick introduction for NS2](https://github.com/balart40/big_data_iteso_phd_public/wiki/Otcl_for_ns2)
     * [Glossary](#glossary)
 
 <br />
