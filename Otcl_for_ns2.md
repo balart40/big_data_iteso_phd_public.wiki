@@ -40,7 +40,7 @@ set b      # Return 1234 which is the value associated with b
 ```
 <br\>
 
-··* When defining variables limit to use only: letters, digits and underscore
+        * When defining variables limit to use only: letters, digits and underscore
 
 <br\>
 
