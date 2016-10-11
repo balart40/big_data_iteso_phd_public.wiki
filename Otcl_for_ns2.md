@@ -30,4 +30,5 @@
 ## commands
 
 * List of Commands
-    * Set: 
+    * **set**
+        * This command is used to assign a variable
