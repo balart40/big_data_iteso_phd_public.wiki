@@ -1,4 +1,4 @@
-# Welcome to the Network Simulator
+# Welcome to the Network Simulator 2 Wiki!
 
 * **Site Map**
     * [Requirements](#requirements)
