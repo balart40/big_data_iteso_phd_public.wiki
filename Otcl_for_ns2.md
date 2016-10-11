@@ -30,8 +30,13 @@
 ## commands
 
 * List of Commands
+    * **Assignment Command/Statement**
     * **set**
         * This command is used to assign a variable
+        * The following example will assign a value to a variable
+```tcl
+set b 1234 # Associate b with 1234
+```
 
 
 <br\>
