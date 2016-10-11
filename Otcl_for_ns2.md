@@ -66,7 +66,7 @@ puts $A($s)               # prints Cheung !!!
 
 * Before reviewing 
 
-```otcl
+```tcl
 set  x  4        # x = 4
 expr $x + 2      # 6 Reason:  expr receives: 4 + 2 ($x is replaced by 4)
 ```
