@@ -64,5 +64,11 @@ set  s  cs455             # s = cs455
 puts $A($s)               # prints Cheung !!!
 ```
 
+* Before reviewing 
+
+```oTcl
+set  x  4        # x = 4
+expr $x + 2      # 6 Reason:  expr receives: 4 + 2 ($x is replaced by 4)
+```
 ## links
 * http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html
