@@ -34,7 +34,7 @@
     * **set**
         * This command is used to assign a variable
         * The following example will assign a value to a variable
-```tcl
+```perl
 set b 1234 # Associate b with 1234
 set b      # Return 1234 which is the value associated with b
 ```
@@ -43,17 +43,26 @@ set b      # Return 1234 which is the value associated with b
     * **Obtaining Variable value**
     * $variableName: will replace "variableName" with the content of that variable
     * **puts**
-```tcl
+```perl
 puts $b        # Output 1234
 puts [set b]   # Output 1234
 ```
-* Let go now with arrays which is used to define a lot of options in NS2
+* Let go now with arrays
      * Arrays
-```tcl
+```perl
 set  A(2)  4567      # A(2) = 4567            
-puts $A(2)	     # Print content of A(2)
+puts $A(2)           # Print content of A(2)
 ```
 <br\>
-* Now 
+* Now Lets review associative arrays which are used widely in NS2 otcl scripts
+    * Associative arrays
+    * Associateive arrays are arrays than are indexed by strings, are also called dictionaries
+```perl
+set  A(cs455)   Cheung    # A(cs355) = Cheung
+puts $A(cs455)            # prints Cheung
+set  s  cs455             # s = cs455
+puts $A($s)               # prints Cheung !!!
+```
+
 ## links
 * http://www.mathcs.emory.edu/~cheung/Courses/558/Syllabus/A2-Tcl/Tcl-1-vars.html
