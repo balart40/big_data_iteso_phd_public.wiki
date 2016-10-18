@@ -92,3 +92,16 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 
 <br\>
 <br\>
+<br\>
+<br\>
+<br\>
+<br\>
+<br\>
+<br\>
+
+## acronyms
+| Acronym       | Description                   | Link                              |
+| ------------- |:-----------------------------:| ---------------------------------:|
+| WAF           |                               |  https://en.wikipedia.org/wiki/Waf|
+| NA            |  NA                           |    NA                             |
+| NA            |  NA                           |    NA                             |
