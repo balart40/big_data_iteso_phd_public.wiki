@@ -47,6 +47,16 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 <br\>
 
 ## installation
+* Steps to Install
+    * Install ubuntu 14.04 LtS
+    * After having ubuntu  installed in your virtual box, a lot of packages would be required to be installed
+        * Then follow the steps provided in this link: https://www.nsnam.org/wiki/Installation#Ubuntu.2FDebian
+    * Download N3.25 all in one
+        * By internet if your ubuntu has internet connection: http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
+        * Or command line
+```bash
+wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
+```
 
 
 <br\>
