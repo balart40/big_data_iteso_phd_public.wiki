@@ -29,7 +29,14 @@
 <br\>
 
 ## requirements
-
+* Operating System
+     * The information placed here was obtained by using **ubuntu 14.04 LTS**
+* NS3 version
+     * The NS3 version we were able to run in the aforementioned OS was **NS3.25**
+     * To get the ns3.25 all in one version u can do it via ubuntu command line
+```bash
+wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
+```
 <br\>
 <br\>
 <br\>
@@ -61,3 +68,8 @@
     * https://www.nsnam.org/wiki/Installation
 * NS3 Visualizer Check
     * https://www.nsnam.org/wiki/PyViz
+* NS3 simulations
+    * http://ns3simulation.com/ns3-manet-simulation/
+* Get NS3.25 all in one
+    * https://www.nsnam.org/docs/release/3.25/tutorial/html/getting-started.html
+    * http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
