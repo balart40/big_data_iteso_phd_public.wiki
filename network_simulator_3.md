@@ -100,6 +100,7 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 <br\>
 
 ## acronyms
+
 | Acronym       | Description                   | Link                              |
 | ------------- |:-----------------------------:| ---------------------------------:|
 | WAF           |                               |  https://en.wikipedia.org/wiki/Waf|
