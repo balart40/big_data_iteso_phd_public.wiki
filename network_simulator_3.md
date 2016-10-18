@@ -73,3 +73,8 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 * Get NS3.25 all in one
     * https://www.nsnam.org/docs/release/3.25/tutorial/html/getting-started.html
     * http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
+* MANET on NS3 video
+    * https://www.youtube.com/watch?v=6efuGOrcF_g
+    * https://www.youtube.com/channel/UCVtMwnKc3h5jc-9oEtaCf3A
+* Installing NS3 on MAC OS
+    * https://www.youtube.com/watch?v=FFNvFzSmgIg
