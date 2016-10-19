@@ -38,6 +38,8 @@
 ```bash
 wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 ```
+* Then de-conpress the file and enter to the directory created after extraction
+    * 
 <br\>
 <br\>
 <br\>
