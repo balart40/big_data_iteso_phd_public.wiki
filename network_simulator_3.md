@@ -120,6 +120,6 @@ and
 
 | Acronym       | Description                   | Link                              |
 | ------------- |:-----------------------------:| ---------------------------------:|
-| WAF           |                               |  https://en.wikipedia.org/wiki/Waf|
+| WAF           |  [No meaning :P](https://groups.google.com/forum/#!topic/waf-users/k20V4G5u_Pw)                             |  https://en.wikipedia.org/wiki/Waf|
 | NA            |  NA                           |    NA                             |
 | NA            |  NA                           |    NA                             |
