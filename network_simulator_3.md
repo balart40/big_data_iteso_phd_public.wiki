@@ -123,7 +123,7 @@ and
 | WAF           |  [No meaning :P](https://groups.google.com/forum/#!topic/waf-users/k20V4G5u_Pw)                             |  https://en.wikipedia.org/wiki/Waf|
 | PDU           |  Protocol/Packet Data Unit    |    NA                             |
 | PSDU          |  Protocol service Data Unit   |    NA                             |
-| NA            |  NA                           |    NA                             |
+| RTS/CTS       |  RequestToSend ClearToSend    |    NA                             |
 | NA            |  NA                           |    NA                             |
 | NA            |  NA                           |    NA                             |
 | NA            |  NA                           |    NA                             |
