@@ -94,6 +94,8 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
     * https://www.youtube.com/channel/UCVtMwnKc3h5jc-9oEtaCf3A
 * Installing NS3 on MAC OS
     * https://www.youtube.com/watch?v=FFNvFzSmgIg
+* Very Helpful page of Oslo University with presentations and MANET on NS3 code
+    * http://www.uio.no/studier/emner/matnat/ifi/INF5090/h15/timeplan/handouts/
 
 <br\>
 <br\>
