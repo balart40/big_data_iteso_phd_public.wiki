@@ -70,9 +70,15 @@ and
 ./build.py --enable-tests --enable-examples
 ```
 * The first one is the basic build, the second compile examples and additional tests.
+    * After installation you should see a summary of modules that were successfully installed and the ones that didn´t
+    *![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build_done.png) 
     * After that you should see that a new directory has been created called "ns-3.25"
     * Go there and you should find something as shown below
     * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/waf.png)
+    * to see the configuration of installation or see what is missing to install use the waf command
+```bash
+./waf configure
+```
 <br\>
 <br\>
 <br\>
