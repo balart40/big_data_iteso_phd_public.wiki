@@ -38,8 +38,7 @@
 ```bash
 wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 ```
-* Then de-conpress the file and enter to the directory created after extraction
-    * 
+* Then decompress the file and enter to the directory created after extraction
 <br\>
 <br\>
 <br\>
@@ -79,6 +78,12 @@ and
 ```bash
 ./waf configure
 ```
+* Now that we have everything in place we need to check if NS3 is working as well as the graphic interface for that go to the directory in which the **waf** file is and type the following command (of an existing test in the repo)
+```bash
+./waf --pyrun src/flow-monitor/examples/wifi-olsr-flowmon.py --vis
+```
+* After that you should see a graphic interface, click on the **"simulate"** as shown below
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/viz_check.png)
 <br\>
 <br\>
 <br\>
