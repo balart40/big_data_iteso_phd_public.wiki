@@ -60,8 +60,16 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 ```bash
 wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 ```
-
-
+* Then extract the compressed file and go to the directory of the uncompressed file
+    * You should see something as shown below:
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build.png)
+    * There are several ways to install ns3 we will provide you two, the recommended one to get started and the completed one
+´´´bash
+./build.py
+and
+./build.py --enable-tests --enable-examples
+´´´
+* The first one is the basic build, the second compile examples and additional tests.
 <br\>
 <br\>
 <br\>
