@@ -121,5 +121,6 @@ and
 | Acronym       | Description                   | Link                              |
 | ------------- |:-----------------------------:| ---------------------------------:|
 | WAF           |  [No meaning :P](https://groups.google.com/forum/#!topic/waf-users/k20V4G5u_Pw)                             |  https://en.wikipedia.org/wiki/Waf|
-| NA            |  NA                           |    NA                             |
+| PDU           |  Protocol/Packet Data Unit    |    NA                             |
+| PSDU          |  Protocol service Data Unit   |    NA                             |
 | NA            |  NA                           |    NA                             |
