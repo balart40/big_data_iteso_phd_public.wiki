@@ -41,12 +41,6 @@ wget http://www.nsnam.org/release/ns-allinone-3.25.tar.bz2
 * Then decompress the file and enter to the directory created after extraction
 <br\>
 <br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
 
 ## installation
 * Steps to Install
@@ -84,15 +78,6 @@ and
 ```
 * After that you should see a graphic interface, click on the **"simulate"** as shown below
     * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/viz_check.png)
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
 <br\>
 <br\>
 
