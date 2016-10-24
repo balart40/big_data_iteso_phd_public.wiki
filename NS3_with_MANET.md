@@ -33,7 +33,7 @@
 ## running the script
 * By language
     * Python
-        *```bash /waf --pyrun src/flow-monitor/examples/wifi-olsr-flowmon.py --vis```
+        * ```bash /waf --pyrun src/flow-monitor/examples/wifi-olsr-flowmon.py --vis```
     * C++
         * For the case of our script which have command line options you can run it plainly or with command line options
 ```bash ./waf --run scratch/febalart_manet_v1 --vis
