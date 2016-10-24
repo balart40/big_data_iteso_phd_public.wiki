@@ -1,7 +1,7 @@
 # Welcome to the MANET in NS3 Wiki!
 
 * **Site Map**
-    * Basic Manet Template code 
+    * [Basic Manet Template code](#basic-manet-template)
         * We recommend you to review the code comments 
         * Also check any doubt at: https://www.nsnam.org/docs/release/3.25/doxygen/annotated.html
     * Running the script
