@@ -114,4 +114,8 @@ make
 
 ## links
 * Netanim example for NS3
-     * http://installfights.blogspot.mx/2016/08/a-netanim-example-for-ns3.html
+    * http://installfights.blogspot.mx/2016/08/a-netanim-example-for-ns3.html
+* Netanim3.107 wiki of ns3 
+    * https://www.nsnam.org/wiki/NetAnim_3.107
+* Net anim NS3 wiki
+    * https://www.nsnam.org/wiki/NetAnim
