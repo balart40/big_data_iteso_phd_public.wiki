@@ -5,6 +5,7 @@
         * We recommend you to review the code comments 
         * Also check any doubt at: https://www.nsnam.org/docs/release/3.25/doxygen/annotated.html
     * [Running the script](#running-the-script)
+    * [Using Netanim to re-play NS3 simulation](#using-netanim-for-ns3-simulations-replay)
 
 <br\>
 <br\>
@@ -39,3 +40,17 @@
         * ```./waf --run scratch/febalart_manet_v1 --vis```
         * or 
         * ```./waf –run “manet­2015 ­­nodespacing=50 ­­pktsize=100 ­­packetrate=500” --vis```
+
+<br\>
+<br\> 
+<br\>
+
+## using netanim for ns3 simulations replay
+* When running the simulations you will see it on the PyViz visualizer as shown below
+![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/viz_check.png)
+* nevertheless if u want to change node attributes as color, etc, one way is using netanim
+* on the code you would need to follow the following methodology (there are others, here we mention one of those)
+* First include the library
+* ```c++
+include "ns3/netanim-module.h"
+```
