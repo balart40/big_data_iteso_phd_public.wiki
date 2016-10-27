@@ -51,4 +51,32 @@
 * nevertheless if u want to change node attributes as color, etc, one way is using netanim
 * on the code you would need to follow the following methodology (there are others, here we mention one of those)
 * First include the library
-*    ```C++ include "ns3/netanim-module.h"```
+```C++ 
+include "ns3/netanim-module.h"
+```
+* Then after instantiating the namespace of ns3, create a pointer to the animation interface API
+```C++
+AnimationInterface * anim = 0;
+```
+* Create a function where you will change nodes attributes
+```C++
+void modify ()
+{
+//pAnim->UpdateNodeColor (nodeId, color.r, color.g, color.b);
+pAnim->UpdateNodeColor (0, 0, 255, 0); // green
+}
+```
+* On the main function create the name of the xml file where the netanim commands will be stored so you can later replay them
+```C++
+std::string animFile = "dynamic_linknode.xml" ;  // Name of file for animation output
+```
+* Create the animation interface object and associate it to the xml you created
+* use the function on the simulation via Simulator scheduling
+```C++
+anim = new AnimationInterface (animFile);
+Simulator::Schedule (Seconds (1), modify);
+```
+* Finally delete the pointer before finishing simulation
+```C++
+delete anim;
+```
