@@ -51,6 +51,7 @@
 * nevertheless if u want to change node attributes as color, etc, one way is using netanim
 * on the code you would need to follow the following methodology (there are others, here we mention one of those)
 * First include the library
-* ```C++
+* 
+```C++
 include "ns3/netanim-module.h"
 ```
