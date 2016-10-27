@@ -92,4 +92,14 @@ delete anim;
 ```bash
 cd netanim-3.107
 ```
-* 
+* proceed to type the following commands in the following order
+```bash
+make clean
+qmake NetAnim.pro
+make
+```
+* After installation is done you can call the program by typing
+```bash
+./NetAnim
+```
+* If you are in the netanim directory, the netanim GUI should prompt as shown below
