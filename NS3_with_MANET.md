@@ -6,6 +6,7 @@
         * Also check any doubt at: https://www.nsnam.org/docs/release/3.25/doxygen/annotated.html
     * [Running the script](#running-the-script)
     * [Using Netanim to re-play NS3 simulation](#using-netanim-for-ns3-simulations-replay)
+    * [Links](#links)
 
 <br\>
 <br\>
@@ -103,3 +104,14 @@ make
 ./NetAnim
 ```
 * If you are in the netanim directory, the netanim GUI should prompt as shown below
+![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimtwo.png)
+* Then you need to load the xml file created as shown below
+![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimloadxml.png)
+* Finally you click play and see all the attributes you changed (color, etc) reflected in the replay
+![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimsimreplay.png)
+
+
+
+## links
+* Netanim example for NS3
+     * http://installfights.blogspot.mx/2016/08/a-netanim-example-for-ns3.html
