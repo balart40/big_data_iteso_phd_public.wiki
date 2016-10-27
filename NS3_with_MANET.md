@@ -109,7 +109,7 @@ make
 ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimloadxml.png)
 * Finally you click play and see all the attributes you changed (color, etc) reflected in the replay
 ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimsimreplay.png)
-
+* From here you can play with the lines of the canvas, nodes size, and other options by placing the mouse over the icons
 
 
 ## links
