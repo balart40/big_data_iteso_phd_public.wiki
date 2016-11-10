@@ -6,6 +6,7 @@
     * [Logging](#logging)
     * [Tracing](#tracing)
     * [Packet Capture tracing](#packet-capture-tracing)
+    * [Creating Nodes](#creating-nodes)
 
 <br\>
 <br\>
@@ -110,8 +111,11 @@ tcpdump -nn -tt -r MANET-0-0.pcap
 apt-get update
 sudo apt-get install wireshark
 ```
-* And use as showb
+* For more info about wireshark see the links section
 <br\>
+
+### creating nodes
+
 <br\>
 <br\>
 <br\>
