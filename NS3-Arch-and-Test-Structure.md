@@ -3,6 +3,8 @@
 
 * Site Map
     * [Header Files](#header-files)
+    * [Logging](#logging)
+    * [Tracing](#tracing)
 
 <br\>
 <br\>
@@ -63,9 +65,28 @@ NS_LOG_COMPONENT_DEFINE ("febalart_manet_v1");
 LogComponentEnable ("febalart_manet_v1", LOG_LEVEL_INFO);
 ```
 * Will enable the Log info of: NS_LOG_INFO, NS_LOG_DEBUG, NS_LOG_ERROR macros
+*  You can also provide unconditional logging macro that is always displayed with NS_LOG_UNCOND, for example see the example shown below
+```C++
+NS_LOG_UNCOND ("Received one packet! I am node "<<socket->GetNode ()->GetId ());
+```
+* The above would show a message in your terminal with the string shown
 
-
-
+### tracing
+* Below two options we provide to trace
+* Basically this will wrap the low-level tracing system to trace packts, and for debug in a *.tr file
+```C++
+AsciiTraceHelper ascii;
+pointToPoint.EnableAsciiAll (ascii.CreateFileStream ("myfirst.tr"));
+````
+* Another way also could be
+```C++
+   std::string tr_name ("wifi-simple-adhoc");
+   AsciiTraceHelper ascii;
+   Ptr<OutputStreamWrapper> osw;
+   osw = ascii.CreateFileStream ( (tr_name + ".tr").c_str());
+   wifiPhy.EnableAsciiAll (osw);
+```
+* For more information regarding parsing and understanding the traces see the links section
 <br\>
 <br\>
 <br\>
@@ -79,3 +100,5 @@ LogComponentEnable ("febalart_manet_v1", LOG_LEVEL_INFO);
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/building-topologies.html#building-a-bus-network-topology
     * Info about the **Logging**
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html
+    * Parsing ASCII *.tr traces file
+        * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html#parsing-ascii-traces
