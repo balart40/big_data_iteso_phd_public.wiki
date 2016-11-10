@@ -98,6 +98,19 @@ wifiPhy.EnablePcap ("febalart_manet_v1", devices);
 pointToPoint.EnablePcapAll ("second");
 csma.EnablePcap ("second", csmaDevices.Get (1), true);
 ```
+* To parse the pcap files just use the following command
+```bash
+tcpdump -nn -tt -r MANET-0-0.pcap
+```
+* You should see something as shown below
+* ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/pcap_tracing.png)
+* Also you can use wireshark
+* Install wireshark as shown below
+```bash
+apt-get update
+sudo apt-get install wireshark
+```
+* And use as showb
 <br\>
 <br\>
 <br\>
@@ -112,3 +125,5 @@ csma.EnablePcap ("second", csmaDevices.Get (1), true);
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html
     * Parsing ASCII *.tr **traces** file
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html#parsing-ascii-traces
+    * Info about Wireshark
+        * http://www.wireshark.org/
