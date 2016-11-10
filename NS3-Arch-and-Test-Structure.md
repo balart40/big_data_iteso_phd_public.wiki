@@ -22,3 +22,4 @@
 * But Where are they?
     * They are inside the ns-3.25 (depends on the version you installed) directory created after the build.
     * More specifically would be ns-3.25/src/ directory as shown below
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_includes.png)
