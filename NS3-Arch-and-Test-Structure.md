@@ -47,7 +47,8 @@ NS_LOG_COMPONENT_DEFINE ("febalart_manet_v1");
 * This will basically declares a logging component called febalart_manet_v1 that allows you to enable and disable console message (meaning in the terminal) logging by reference to the name
 * Now you can declare the level of verbosity you can see in the console by the following command
 * Below a table of the available verbosity options
-| Level         |Description                      | Associated Macro| Enable it with    |
+
+| Level         | Description                     | Associated Macro| Enable it with    |
 | ------------- |:-------------------------------:|:---------------:|------------------:|
 | LOG_ERROR     | Log error messages              | NS_LOG_ERROR    | LOG_LEVEL_ERROR   |
 | LOG_WARN      | Log warning messages            | NS_LOG_WARRN    | LOG_LEVEL_WARN    |
@@ -56,6 +57,7 @@ NS_LOG_COMPONENT_DEFINE ("febalart_manet_v1");
 | LOG_FUNCTION  | Log msgs describing fn called   | NS_LOG_FUNCTION | LOG_LEVEL_FUNCTION|
 | LOG_LOGIC     | Log msgs describing logical flow| NS_LOG_LOGIC    | LOG_LEVEL_LOGIC   |
 | LOG_ALL       | Log everything above            | No macro        | LOG_LEVEL_ALL     |
+
 * For with the configuration shown below
 ```C++
 LogComponentEnable ("febalart_manet_v1", LOG_LEVEL_INFO);
