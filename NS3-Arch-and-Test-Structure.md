@@ -1,10 +1,11 @@
 # Welcome to the NS3 Arch and NS3 Test Structure Wiki
 ## Here we will try to provide the minimum know-how to get your hands on, but also will provide you pointers to dig in more in case you want to
 
-* Site Map
+* **Site Map**
     * [Header Files](#header-files)
     * [Logging](#logging)
     * [Tracing](#tracing)
+    * [Packet Capture tracing](#packet-capture-tracing)
 
 <br\>
 <br\>
@@ -88,6 +89,14 @@ pointToPoint.EnableAsciiAll (ascii.CreateFileStream ("myfirst.tr"));
 ```
 * For more information regarding parsing and understanding the traces see the links section
 <br\>
+### packet capture tracing
+* NS3 provides a feature to traces the packest in a .pcap (acronym for packet capture)
+* Depending of the helper you used to create your net devices you will use the **EnablePcap** or **EnablePcapAll**
+```C++
+wifiPhy.EnablePcap ("febalart_manet_v1", devices);
+pointToPoint.EnablePcapAll ("second");
+csma.EnablePcap ("second", csmaDevices.Get (1), true);
+```
 <br\>
 <br\>
 <br\>
@@ -95,10 +104,10 @@ pointToPoint.EnableAsciiAll (ascii.CreateFileStream ("myfirst.tr"));
 <br\>
 <br\>
 <br\>
-* Pointers or Links
+* **Pointers or Links**
     * Info about the **headers**
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/building-topologies.html#building-a-bus-network-topology
     * Info about the **Logging**
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html
-    * Parsing ASCII *.tr traces file
+    * Parsing ASCII *.tr **traces** file
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html#parsing-ascii-traces
