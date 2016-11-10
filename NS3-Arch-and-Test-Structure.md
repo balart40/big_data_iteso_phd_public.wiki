@@ -48,7 +48,7 @@ NS_LOG_COMPONENT_DEFINE ("febalart_manet_v1");
 * Now you can declare the level of verbosity you can see in the console by the following command
 * Below a table of the available verbosity options
 | Level         |Description                      | Associated Macro| Enable it with    |
-| ------------- |:-------------------------------:|:---------------:| -----------------:|
+| ------------- |:-------------------------------:|:---------------:|------------------:|
 | LOG_ERROR     | Log error messages              | NS_LOG_ERROR    | LOG_LEVEL_ERROR   |
 | LOG_WARN      | Log warning messages            | NS_LOG_WARRN    | LOG_LEVEL_WARN    |
 | LOG_DEBUG     | Log relatively rare/debug       | NS_LOG_DEBUG    | LOG_LEVEL_DEBUG   |
