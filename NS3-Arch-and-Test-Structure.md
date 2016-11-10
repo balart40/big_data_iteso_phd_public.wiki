@@ -89,6 +89,7 @@ pointToPoint.EnableAsciiAll (ascii.CreateFileStream ("myfirst.tr"));
 ```
 * For more information regarding parsing and understanding the traces see the links section
 <br\>
+
 ### packet capture tracing
 * NS3 provides a feature to traces the packest in a .pcap (acronym for packet capture)
 * Depending of the helper you used to create your net devices you will use the **EnablePcap** or **EnablePcapAll**
