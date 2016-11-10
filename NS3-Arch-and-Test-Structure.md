@@ -115,7 +115,12 @@ sudo apt-get install wireshark
 <br\>
 
 ### creating nodes
-
+* The first thing you need to do to build any kind of network is to have nodes and you do that by the following command
+* It will instantiate a [NodeContainer](https://www.nsnam.org/doxygen/classns3_1_1_node_container.html) objects which basically hold the multiple Ptr<[Node](https://www.nsnam.org/doxygen/classns3_1_1_node.html)> which are used to refer to the nodes
+```C++
+NodeContainer c;
+c.Create (2);
+```
 <br\>
 <br\>
 <br\>
