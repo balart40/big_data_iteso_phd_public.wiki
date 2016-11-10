@@ -1,3 +1,24 @@
 # Welcome to the NS3 Arch and NS3 Test Structure Wiki
 ## Here we will try to provide the minimum know-how to get your hands on, but also will provide you pointers to dig in more in case you want to
 
+* Site Map
+    * [Header Files](#header-files)
+
+### header files
+* As any C++ test you require the basic C++ headers to make your test work, below an example
+```C++
+#include "ns3/core-module.h"
+#include "ns3/network-module.h"
+#include "ns3/applications-module.h"
+#include "ns3/mobility-module.h"
+#include "ns3/stats-module.h"
+#include "ns3/wifi-module.h"
+#include "ns3/internet-module.h"
+#include "ns3/olsr-module.h"
+#include "ns3/netanim-module.h"
+
+#include <iostream>
+```
+* But Where are they?
+    * They are inside the ns-3.25 (depends on the version you installed) directory created after the build.
+    * More specifically would be ns-3.25/src/ directory as shown below
