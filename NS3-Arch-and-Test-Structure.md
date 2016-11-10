@@ -41,10 +41,24 @@
 
 ### logging
 * You usually will find a logging component as shown below
-* 
+```C++
+NS_LOG_COMPONENT_DEFINE ("febalart_manet_v1");
+```
+* This will basically declares a logging component called febalart_manet_v1 that allows you to enable and disable console message (meaning in the terminal) logging by reference to the name
 
 
 
 
 <br\>
 <br\>
+<br\>
+<br\>
+<br\>
+<br\>
+<br\>
+<br\>
+* Pointers or Links
+    * Info about the **headers**
+        * https://www.nsnam.org/docs/release/3.26/tutorial/html/building-topologies.html#building-a-bus-network-topology
+    * Info about the **Logging**
+        * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html
