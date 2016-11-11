@@ -136,6 +136,7 @@ c.Create (2);
     * Will help you to create WifiNetDevices (we will see about this in the further sections)
     * For now help you to configure two important things
         * The standard
+
 | **Standard**                   | **Description**                                      |
 | ------------------------------ |:----------------------------------------------------:|
 | WIFI_PHY_STANDARD_80211a       | OFDM PHY for the 5 GHz band (Clause 17)              |
