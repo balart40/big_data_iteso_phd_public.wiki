@@ -137,7 +137,7 @@ c.Create (2);
     * For now help you to configure two important things
         * The standard
 | **Standard**                   | **Description**                                      |
-| -------------------------------|:----------------------------------------------------:|
+| ------------------------------ |:----------------------------------------------------:|
 | WIFI_PHY_STANDARD_80211a       | OFDM PHY for the 5 GHz band (Clause 17)              |
 | WIFI_PHY_STANDARD_80211b       | DSSS PHY (Clause 15) and HR/DSSS PHY (Clause 18)     | 
 | WIFI_PHY_STANDARD_80211g       | ERP-OFDM PHY (Clause 19, Section 19.5)               |
