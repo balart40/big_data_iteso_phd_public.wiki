@@ -126,7 +126,7 @@ c.Create (2);
     * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_nodes_I.png)
 * But they are just empty "hulls", empty structures with anything on it, no PHY, no MAC, no nothing...
     * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/n3_nodes_II.png)
-    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_nodes_III.png)
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_nodes_IV.png)
 <br\>
 
 <br\>
