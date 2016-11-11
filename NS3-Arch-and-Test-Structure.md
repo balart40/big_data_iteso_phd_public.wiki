@@ -7,6 +7,7 @@
     * [Tracing](#tracing)
     * [Packet Capture tracing](#packet-capture-tracing)
     * [Creating Nodes](#creating-nodes)
+    * [Physical and Mac Configuration](#physical-and-mac-configuration)
 
 <br\>
 <br\>
@@ -114,7 +115,7 @@ sudo apt-get install wireshark
 * For more info about wireshark see the links section
 <br\>
 
-### creating nodes
+### **creating nodes**
 * The first thing you need to do to build any kind of network is to have nodes and you do that by the following command
 * It will instantiate a [NodeContainer](https://www.nsnam.org/doxygen/classns3_1_1_node_container.html) objects which basically hold the multiple Ptr<[Node](https://www.nsnam.org/doxygen/classns3_1_1_node.html)> which are used to refer to the nodes
 ```C++
@@ -129,6 +130,24 @@ c.Create (2);
     * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_nodes_IV.png)
 <br\>
 
+### **physical and mac configuration**
+* There are several orders in which you can do this, we will present you the one we use as default
+* The [**wifiHelper**](https://www.nsnam.org/doxygen/classns3_1_1_wifi_helper.html)
+    * Will help you to create WifiNetDevices (we will see about this in the further sections)
+    * For now help you to configure two important things
+        * The standard
+| **Standard**                   | **Description**                                      |
+| -------------------------------|:----------------------------------------------------:|
+| WIFI_PHY_STANDARD_80211a       | OFDM PHY for the 5 GHz band (Clause 17)              |
+| WIFI_PHY_STANDARD_80211b       | DSSS PHY (Clause 15) and HR/DSSS PHY (Clause 18)     | 
+| WIFI_PHY_STANDARD_80211g       | ERP-OFDM PHY (Clause 19, Section 19.5)               |
+| WIFI_PHY_STANDARD_80211_10MHZ  | OFDM PHY for the 5 GHz band (Clause 17 with 10 MHz channel bandwidth)|
+| WIFI_PHY_STANDARD_80211_5MHZ   | OFDM PHY for the 5 GHz band (Clause 17 with 5 MHz channel bandwidth) |
+| WIFI_PHY_STANDARD_holland      | This is intended to be the configuration used in this paper: Gavin Holland, Nitin Vaidya and Paramvir Bahl, "A Rate-Adaptive MAC Protocol for Multi-Hop Wireless Networks", in Proc. |
+| WIFI_PHY_STANDARD_80211n_2_4GHZ| HT OFDM PHY for the 2.4 GHz band (clause 20)         |
+| WIFI_PHY_STANDARD_80211n_5GHZ  | HT OFDM PHY for the 2.4 GHz band (clause 20)         |
+| WIFI_PHY_STANDARD_80211ac      | VHT OFDM PHY (clause 22)                             |
+
 <br\>
 <br\>
 <br\>
@@ -138,7 +157,9 @@ c.Create (2);
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/building-topologies.html#building-a-bus-network-topology
     * Info about the **Logging**
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html
-    * Parsing ASCII *.tr **traces** file
+    * Parsing ASCII .tr **traces** file
         * https://www.nsnam.org/docs/release/3.26/tutorial/html/tweaking.html#parsing-ascii-traces
     * Info about Wireshark
         * http://www.wireshark.org/
+    * **wifinetdevice** user documentation
+        * https://www.nsnam.org/docs/release/3.26/models/html/wifi-user.html
