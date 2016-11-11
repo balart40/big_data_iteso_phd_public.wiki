@@ -122,7 +122,13 @@ NodeContainer c;
 c.Create (2);
 ```
 <br\>
+* At this point you just have created nodes
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_nodes_I.png)
+* But they are just empty "hulls", empty structures with anything on it, no PHY, no MAC, no nothing...
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/n3_nodes_II.png)
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_nodes_III.png)
 <br\>
+
 <br\>
 <br\>
 <br\>
