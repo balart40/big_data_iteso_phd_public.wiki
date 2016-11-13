@@ -135,7 +135,7 @@ c.Create (2);
 * The [**wifiHelper**](https://www.nsnam.org/doxygen/classns3_1_1_wifi_helper.html)
     * Will help you to create WifiNetDevices (we will see about this in the further sections)
     * For now help you to configure two important things
-        * The standard
+        * **The standard**
 
 | **Standard**                   | **Description**                                      |
 | ------------------------------ |:----------------------------------------------------:|
@@ -148,6 +148,31 @@ c.Create (2);
 | WIFI_PHY_STANDARD_80211n_2_4GHZ| HT OFDM PHY for the 2.4 GHz band (clause 20)         |
 | WIFI_PHY_STANDARD_80211n_5GHZ  | HT OFDM PHY for the 2.4 GHz band (clause 20)         |
 | WIFI_PHY_STANDARD_80211ac      | VHT OFDM PHY (clause 22)                             |
+
+* Besides the standard you can set the rate control and other attributes via the *Remote Station Manager
+    * Holds per-remote station state, the state in this class is used to keep track of association status if we are in an infrastructure network and to perform the selection of tc parameters on a per-packet basis
+    * You can setup the control rate algorithm
+| **Rate Control Algorithm**     | **Description**                                      |
+| ------------------------------ |:----------------------------------------------------:|
+| ns3::MinstrelHtWifiManager     | Implementation of Minstrel HT Rate Control Algorithm | 
+| ns3::MinstrelWifiManager       | Implementation of Minstrel Rate Control Algorithm    |
+| ns3::AparfWifiManager          | APARF power and rate control algorithm               |
+| ns3::ArfWifiManager            | ARF (Automatic Rate Fallback) - Default in WifiHelper|
+| ns3::AarfcdWifiManager         | Auto Rate fallback algorithm (CD-Collission Detection|
+| ns3::RraaWifiManager           | Robust Rate Adaptation Algorithm                     |
+| ns3::ParfWifiManager           | PARF Rate control Algorithm                          |
+| ns3::IdealWifiManager          | Ideal rate control algorithm, similar to RBAR        |
+| ns3::OnoeWifiManager           | Default for madwifi driver,  by Atsushi Onoe         |
+| ns3::AmrrWifiManager           | AMRR rate control algorithm by M Lacage              |
+| ns3::CaraWifiManager           | Collision Aware Rate Adaptation                      |
+| ns3::AarfWifiManager           | Adaptation ARF                                       |
+
+* You can setup the rate control algorithm with the command below
+```C++
+ wifi.SetRemoteStationManager ("ns3::ArfWifiManager");
+```
+
+* The MAC
 
 <br\>
 <br\>
