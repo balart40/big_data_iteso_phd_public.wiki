@@ -203,6 +203,28 @@ wifiMac.SetType ("ns3::AdhocWifiMac","QosSupported", BooleanValue (false));
 | ns3::RegularWifiMac            | Base class for all MAC-level Wifi objs WifiMac(DCA,EDCA)|
 | ns3::WifiMac                   | Base class for all MAC-level Wifi objets                | 
 
+* then we will need to create the PHY objects, we only have two helpers which both inherits from the WifiPhyHelper Class
+    * YansWifiPhyHelper (Yet Another Network Simulator: http://cutebugs.net/files/wns2-yans.pdf)
+        * Here Pcap and ascii traces can be enabled
+    * SpectrumWifiPhyHelper
+        * PHY objects for the spectrum model
+* Therefore the usual configuration is shown below
+```C++
+YansWifiPhyHelper wifiPhyHelper = YansWifiPhyHelper::Default ();
+````
+* For more info about the YansWifiPhyHelper you can go [**HERE**](https://www.nsnam.org/docs/release/3.26/models/html/wifi-user.html#yanswifichannelhelper)
+* Now you will need to connect the PHY objects to a channel, for that you need to create the channel object as well
+     * YansWifiChannelHelper
+     * SpectrumChannelHelper
+* The object creation is done as shown below
+```C++
+YansWifiChannelHelper wifiChannelHelper = YansWifiChannelHelper::Default ();
+Ptr<WifiChannel> wifiChannel = wifiChannelHelper.Create ();
+```
+* And finally you can connect the phy objects with the channel
+```C++
+wifiPhyHelper.SetChannel (wifiChannel);
+```
 
 <br\>
 <br\>
