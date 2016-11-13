@@ -152,6 +152,7 @@ c.Create (2);
 * Besides the standard you can set the rate control and other attributes via the *Remote Station Manager
     * Holds per-remote station state, the state in this class is used to keep track of association status if we are in an infrastructure network and to perform the selection of tc parameters on a per-packet basis
     * You can setup the control rate algorithm
+
 | **Rate Control Algorithm**     | **Description**                                      |
 | ------------------------------ |:----------------------------------------------------:|
 | ns3::MinstrelHtWifiManager     | Implementation of Minstrel HT Rate Control Algorithm | 
