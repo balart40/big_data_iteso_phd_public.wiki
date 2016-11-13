@@ -225,7 +225,8 @@ Ptr<WifiChannel> wifiChannel = wifiChannelHelper.Create ();
 ```C++
 wifiPhyHelper.SetChannel (wifiChannel);
 ```
-
+* The channel Helper also have the following items
+* The PropagationLossModel, the propagation models available are
 <br\>
 <br\>
 <br\>
