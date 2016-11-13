@@ -174,6 +174,35 @@ c.Create (2);
 ```
 
 * The MAC
+    * Now we will need to setup the MAC for that we have the following MAC helpers
+
+| **MAC helper**                 | **Description**                                       |
+| ------------------------------ |:-----------------------------------------------------:|
+| NqosWaveMacHelper              | Non Quality Of servive, Inherits from WifiMacHelper   | 
+| NqosWifiMacHelper              | Inherits from WifiMacHelper                           |
+| QosWaveMacHelper               | Quality of Service, Inherits from WifiMacHelper       |
+| QosWifiMacHelper               | Inherits from WifiMacHelper                           |
+| VhtWifiMacHelper               | VHT-enabled MAC layer, QosWifiMacHelper->WifiMacHelper| 
+| WifiMacHelper                  | Create MAC layers for ns3::WifiNetDevice              |
+
+* So you create the MAC instantiation with the following command as an example
+```C++
+WifiMacHelper wifiMac;
+```
+* This will have default a AdhocWifiMac and Qos Supported as default but you can setup manually with the following commands
+```
+wifiMac.SetType ("ns3::AdhocWifiMac","QosSupported", BooleanValue (false));
+```
+* Other WifiMac available are
+
+| **MAC Type  **                 | **Description**                                         |
+| ------------------------------ |:-------------------------------------------------------:|
+| ns3::ApWifiMac                 | Access Point-state machine RegularWifiMac->WifiMac      |
+| ns3::StaWifiMac                | Station Wifi MAC RegularWifiMac->WifiMac                |
+| ns3::AdhocWifiMac              | Ad-hoc Wifi MAC RegularWifiMac->WifiMac                 |
+| ns3::RegularWifiMac            | Base class for all MAC-level Wifi objs WifiMac(DCA,EDCA)|
+| ns3::WifiMac                   | Base class for all MAC-level Wifi objets                | 
+
 
 <br\>
 <br\>
