@@ -263,7 +263,12 @@ wifiChannel.AddPropagationLoss ("ns3::RangePropagationLossModel"); //wireless ra
 | **Propagation Delay**          | **Description**                                       |
 | ------------------------------ |:-----------------------------------------------------:|
 | [ns3::ConstantSpeedPropagationDelayModel](https://www.nsnam.org/doxygen/classns3_1_1_constant_speed_propagation_delay_model.html)| the propagation speed is constant | 
-| [ns3::RandomPropagationDelayModel](https://www.nsnam.org/doxygen/classns3_1_1_random_propagation_delay_model.html)| the propagation delay is random |
+| [ns3::RandomPropagationDelayModel](https://www.nsnam.org/doxygen/classns3_1_1_random_propagation_delay_model.html)| the propagation delay is random|
+
+* This can be setup by the following command
+```C++
+wifiChannel.SetPropagationDelay ("ns3::ConstantSpeedPropagationDelayModel");
+```
 
 <br\>
 <br\>
