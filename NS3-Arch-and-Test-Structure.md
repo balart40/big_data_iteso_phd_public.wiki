@@ -244,9 +244,7 @@ wifiPhyHelper.SetChannel (wifiChannel);
 | [ns3::NakagamiPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_nakagami_propagation_loss_model.html) | Nakagami-m fast fading propagation loss mode |
 | [ns3::OkumuraHataPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_okumura_hata_propagation_loss_model.html)| this class implements the Okumura Hata propagation loss model |
 | [ns3::RandomPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_random_propagation_loss_model.html) | The propagation loss follows a random distribution. |
-| [ns3::RangePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_range_propagation_loss_model.html) | The propagation loss depends only on the distance (range) between transmitter and receiver.
-
-The single MaxRange attribute (units of meters) determines path loss. Receivers at or within MaxRange meters receive the transmission at the transmit power level. Receivers beyond MaxRange receive at power -1000 dBm (effectively zero |
+| [ns3::RangePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_range_propagation_loss_model.html) | The propagation loss depends only on the distance (range) between transmitter and receiver.The single MaxRange attribute (units of meters) determines path loss. Receivers at or within MaxRange meters receive the transmission at the transmit power level. Receivers beyond MaxRange receive at power -1000 dBm (effectively zero |
 | [ns3::ThreeLogDistancePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_three_log_distance_propagation_loss_model.html) | [A log distance path loss propagation model with three distance fields.](https://www.nsnam.org/doxygen/classns3_1_1_three_log_distance_propagation_loss_model.html#details) |
 | [ns3::TwoRayGroundPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_two_ray_ground_propagation_loss_model.html) | a Two-Ray Ground propagation loss model ported from NS2|
 
