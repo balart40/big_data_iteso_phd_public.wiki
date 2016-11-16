@@ -227,6 +227,14 @@ wifiPhyHelper.SetChannel (wifiChannel);
 ```
 * The channel Helper also have the following items
 * The PropagationLossModel, the propagation models available are
+
+| **Propagation Model**              | **Description**                                      |
+| ---------------------------------- |:----------------------------------------------------:|
+| [ns3::BuildingsPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_buildings_propagation_loss_model.html#details)| Propagation Phenomena in presence of buildings              |
+| ns3::Cost231PropagationLossModel   | DSSS PHY (Clause 15) and HR/DSSS PHY (Clause 18)     | 
+| ns3::FixedRssLossModel             |    |
+| ns3::FriisPropagationLossModel     |    |
+
 <br\>
 <br\>
 <br\>
