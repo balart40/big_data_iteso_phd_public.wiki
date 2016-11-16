@@ -231,9 +231,29 @@ wifiPhyHelper.SetChannel (wifiChannel);
 | **Propagation Model**              | **Description**                                      |
 | ---------------------------------- |:----------------------------------------------------:|
 | [ns3::BuildingsPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_buildings_propagation_loss_model.html#details)| Propagation Phenomena in presence of buildings              |
-| ns3::Cost231PropagationLossModel   | DSSS PHY (Clause 15) and HR/DSSS PHY (Clause 18)     | 
-| ns3::FixedRssLossModel             |    |
-| ns3::FriisPropagationLossModel     |    |
+| [ns3::Cost231PropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_cost231_propagation_loss_model.html) | COST-Hata Model | 
+| [ns3::FixedRssLossModel](https://www.nsnam.org/doxygen/classns3_1_1_fixed_rss_loss_model.html)| Return a constant received power level independent of the transmit power.
+
+The received power is constant independent of the transmit power. The user must set received power level through the Rss attribute or public SetRss() method. Note that if this loss model is chained to other loss models via SetNext() method, it can only be the first loss model in such a chain, or else it will disregard the losses computed by loss models that precede it in the chain.   |
+| [ns3::FriisPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_friis_propagation_loss_model.html)| a Friis propagation loss model    |
+| [ns3::ItuR1238PropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_itu_r1238_propagation_loss_model.html)| This class implements the ITU-R 1238 propagation loss model. |
+| [ns3::ItuR1411LosPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_itu_r1411_los_propagation_loss_model.html)|This class implements the ITU-R 1411 LOS propagation model for Line-of-Sight (LoS) short range outdoor communication in the frequency range 300 MHz to 100 GHz. |
+| [ns3::ItuR1411NlosOverRooftopPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_itu_r1411_nlos_over_rooftop_propagation_loss_model.html)| This class implements the ITU-R 1411 LOS propagation model for Non-Line-of-Sight (NLoS) short range outdoor communication over rooftops in the frequency range 300 MHz to 100 GHz.|
+| [ns3::JakesPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_jakes_propagation_loss_model.html) | a Jakes narrowband propagation model.|
+| [ns3::Kun2600MhzPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_kun2600_mhz_propagation_loss_model.html) | Empirical propagation model for the 2.6 GHz frequency|
+| [ns3::LogDistancePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_log_distance_propagation_loss_model.html) | [A log distance propagation model](https://www.nsnam.org/doxygen/classns3_1_1_log_distance_propagation_loss_model.html#details) |
+| [ns3::MatrixPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_matrix_propagation_loss_model.html) | The propagation loss is fixed for each pair of nodes and doesn't depend on their actual positions.
+
+This is supposed to be used by synthetic tests. Note that by default propagation loss is assumed to be symmetric. |
+| [ns3::NakagamiPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_nakagami_propagation_loss_model.html) | Nakagami-m fast fading propagation loss mode |
+| [ns3::OkumuraHataPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_okumura_hata_propagation_loss_model.html)| this class implements the Okumura Hata propagation loss model |
+| [ns3::RandomPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_random_propagation_loss_model.html) | The propagation loss follows a random distribution. |
+| [ns3::RangePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_range_propagation_loss_model.html) | The propagation loss depends only on the distance (range) between transmitter and receiver.
+
+The single MaxRange attribute (units of meters) determines path loss. Receivers at or within MaxRange meters receive the transmission at the transmit power level. Receivers beyond MaxRange receive at power -1000 dBm (effectively zero |
+| [ns3::ThreeLogDistancePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_three_log_distance_propagation_loss_model.html) | [A log distance path loss propagation model with three distance fields.](https://www.nsnam.org/doxygen/classns3_1_1_three_log_distance_propagation_loss_model.html#details) |
+| [ns3::TwoRayGroundPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_two_ray_ground_propagation_loss_model.html) | a Two-Ray Ground propagation loss model ported from NS2|
+
 
 <br\>
 <br\>
