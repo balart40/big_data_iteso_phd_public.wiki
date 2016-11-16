@@ -248,7 +248,15 @@ wifiPhyHelper.SetChannel (wifiChannel);
 | [ns3::ThreeLogDistancePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_three_log_distance_propagation_loss_model.html) | [A log distance path loss propagation model with three distance fields.](https://www.nsnam.org/doxygen/classns3_1_1_three_log_distance_propagation_loss_model.html#details) |
 | [ns3::TwoRayGroundPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_two_ray_ground_propagation_loss_model.html) | a Two-Ray Ground propagation loss model ported from NS2|
 
-
+* Therefore you can add the propagation as shown in the examples below
+* Example 1: Here rss is provided by the user via command line or you can define de variable on your code
+```C++
+wifiChannel.AddPropagationLoss ("ns3::FixedRssLossModel","Rss",DoubleValue (rss));
+wifiChannel.AddPropagationLoss ("ns3::FriisPropagationLossModel", "Frequency", DoubleValue (5e9));
+wifiChannel.AddPropagationLoss ("ns3::FriisPropagationLossModel");
+wifiChannel.AddPropagationLoss ("ns3::RangePropagationLossModel"); //wireless range limited to 5 meters!
+```
+* Also you can set the SetPropagationDelay, the propagation delay models available are
 <br\>
 <br\>
 <br\>
