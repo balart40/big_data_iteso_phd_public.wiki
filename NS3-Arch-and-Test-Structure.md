@@ -195,7 +195,7 @@ wifiMac.SetType ("ns3::AdhocWifiMac","QosSupported", BooleanValue (false));
 ```
 * Other WifiMac available are
 
-| **MAC Type  **                 | **Description**                                         |
+| **MAC Type**                   | **Description**                                         |
 | ------------------------------ |:-------------------------------------------------------:|
 | ns3::ApWifiMac                 | Access Point-state machine RegularWifiMac->WifiMac      |
 | ns3::StaWifiMac                | Station Wifi MAC RegularWifiMac->WifiMac                |
@@ -242,9 +242,7 @@ The received power is constant independent of the transmit power. The user must 
 | [ns3::JakesPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_jakes_propagation_loss_model.html) | a Jakes narrowband propagation model.|
 | [ns3::Kun2600MhzPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_kun2600_mhz_propagation_loss_model.html) | Empirical propagation model for the 2.6 GHz frequency|
 | [ns3::LogDistancePropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_log_distance_propagation_loss_model.html) | [A log distance propagation model](https://www.nsnam.org/doxygen/classns3_1_1_log_distance_propagation_loss_model.html#details) |
-| [ns3::MatrixPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_matrix_propagation_loss_model.html) | The propagation loss is fixed for each pair of nodes and doesn't depend on their actual positions.
-
-This is supposed to be used by synthetic tests. Note that by default propagation loss is assumed to be symmetric. |
+| [ns3::MatrixPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_matrix_propagation_loss_model.html) | The propagation loss is fixed for each pair of nodes and doesn't depend on their actual positions. This is supposed to be used by synthetic tests. Note that by default propagation loss is assumed to be symmetric. |
 | [ns3::NakagamiPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_nakagami_propagation_loss_model.html) | Nakagami-m fast fading propagation loss mode |
 | [ns3::OkumuraHataPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_okumura_hata_propagation_loss_model.html)| this class implements the Okumura Hata propagation loss model |
 | [ns3::RandomPropagationLossModel](https://www.nsnam.org/doxygen/classns3_1_1_random_propagation_loss_model.html) | The propagation loss follows a random distribution. |
