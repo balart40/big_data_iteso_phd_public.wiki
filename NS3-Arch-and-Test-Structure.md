@@ -135,10 +135,12 @@ c.Create (2);
 * There are several orders in which you can do this, we will present you the one we use as default
 * The [**wifiHelper**](https://www.nsnam.org/doxygen/classns3_1_1_wifi_helper.html)
     * Will help you to create WifiNetDevices (we will see about this in the further sections)
+
 ```C++
 WifiHelper wifi = WifiHelper::Default ();
 wifi.SetStandard (WIFI_PHY_STANDARD_80211g);
 ```
+
     * For now help you to configure two important things
         * **The standard**
 
