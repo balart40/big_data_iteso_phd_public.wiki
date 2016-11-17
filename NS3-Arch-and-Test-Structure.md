@@ -141,8 +141,8 @@ WifiHelper wifi = WifiHelper::Default ();
 wifi.SetStandard (WIFI_PHY_STANDARD_80211g);
 ```
 
-    * For now help you to configure two important things
-        * **The standard**
+* For now help you to configure two important things
+    * **The standard**
 
 | **Standard**                   | **Description**                                      |
 | ------------------------------ |:----------------------------------------------------:|
