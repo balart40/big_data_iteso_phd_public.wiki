@@ -8,6 +8,7 @@
     * [Packet Capture tracing](#packet-capture-tracing)
     * [Creating Nodes](#creating-nodes)
     * [Physical and Mac Configuration](#physical-and-mac-configuration)
+    * [Creating WifiNetDevices](#creating-wifinetdevices)
 
 <br\>
 <br\>
@@ -268,6 +269,12 @@ wifiChannel.AddPropagationLoss ("ns3::RangePropagationLossModel"); //wireless ra
 * This can be setup by the following command
 ```C++
 wifiChannel.SetPropagationDelay ("ns3::ConstantSpeedPropagationDelayModel");
+```
+
+### creating wifinetdevices
+* Finally we will put together the MAC, de PHY with the nodes via NetDeviceContainer
+```C++
+NetDeviceContainer wifiContainer = WifiHelper::Install (wifiPhyHelper, wifiMac, c);
 ```
 
 <br\>
