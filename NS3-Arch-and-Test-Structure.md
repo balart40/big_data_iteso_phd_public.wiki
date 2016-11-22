@@ -280,7 +280,8 @@ wifiChannel.SetPropagationDelay ("ns3::ConstantSpeedPropagationDelayModel");
 ### creating wifinetdevices
 * Finally we will put together the MAC, de PHY with the nodes via NetDeviceContainer
 ```C++
-NetDeviceContainer wifiContainer = WifiHelper::Install (wifiPhyHelper, wifiMac, c);
+//NetDeviceContainer wifiContainer = WifiHelper::Install (wifiPhyHelper, wifiMac, c);
+NetDeviceContainer wifiContainer = wifi.Install (wifiPhyHelper, wifiMac, c);
 ```
 
 <br\>
