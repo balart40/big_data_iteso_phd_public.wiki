@@ -301,5 +301,7 @@ NetDeviceContainer wifiContainer = wifi.Install (wifiPhyHelper, wifiMac, c);
         * https://www.nsnam.org/docs/release/3.26/models/html/wifi-user.html
     * List of all traces
         * https://www.nsnam.org/docs/release/3.19/doxygen/group___trace_source_list.html
+    * Information about packets
+        * https://www.nsnam.org/docs/models/html/packets.html
 
 
