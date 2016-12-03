@@ -284,6 +284,10 @@ wifiChannel.SetPropagationDelay ("ns3::ConstantSpeedPropagationDelayModel");
 NetDeviceContainer wifiContainer = wifi.Install (wifiPhyHelper, wifiMac, c);
 ```
 
+* So Finally we have our wifiNetDevice, looking back to the empty definition of nodes we have, now you could see it as shown below
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/wifiNetDeviceMine.png)
+* A more detailed diagram is provided by the NS3 documentation at: https://www.nsnam.org/docs/models/html/wifi-design.html
+    * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/wifiNetDeviceNs3.png)  
 <br\>
 <br\>
 <br\>
