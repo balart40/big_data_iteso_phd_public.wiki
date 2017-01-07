@@ -44,6 +44,16 @@
     * They are inside the ns-3.25 (depends on the version you installed) directory created after the build.
     * More specifically would be ns-3.25/src/ directory as shown below
     * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_includes.png)
+* Now there you will find only the headers (*.h) and code (*.cc) of the module, you won´t be able to find the <nameOfModule>-module.h.
+    * That will be found at the YOURPATH/ns-allinone-3.25/ns-3.25/build
+    * Below you will found two directories
+    * The ns3 (which is often called as #include "ns3/aodv-module.h" in the code, there you will find the module-module.h file as shown below
+        * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_source_files_h.png)
+    * The module will call the headers required, which will be linked with the *.cc files mentioned earlier
+        * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/aodv_moduleH.png)
+    * The src directory will have the compiled .cc files of your module
+        * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_src.png)
+        * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/ns3_src_aodv.png)
 
 ### logging
 * You usually will find a logging component as shown below
