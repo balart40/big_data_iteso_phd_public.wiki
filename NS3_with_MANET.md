@@ -123,7 +123,7 @@ make
 ```bash
 PathToYourNs3Distro/ns-allinone-3.25/ns-3.25/doc/build.txt
 ```
-* As shown in the image below
+* As shown in the image below  
 []!(https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build.png)
 * Below also the link of the build.txt file of the ns3.25 allione distro
     * https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build.txt
