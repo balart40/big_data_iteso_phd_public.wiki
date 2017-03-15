@@ -7,8 +7,8 @@
     * [Links](#links)
     * [Acronyms](#acronyms)
 
-<br\>
 
+<br\>
 ## requirements
 * Operating System
      * The information placed here was obtained by using **ubuntu 14.04 LTS**
