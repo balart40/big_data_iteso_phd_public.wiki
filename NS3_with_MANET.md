@@ -87,7 +87,7 @@ delete anim;
     * https://www.nsnam.org/doxygen/colors-link-description_8cc_source.html
     * Or if you have it already installed at:
         * ns-allinone-3.25/ns-3.25/src/netanim/examples/colors-link-description.cc
-<br\>
+<br/>
 * After you run the test you will find that a file was created in the case of this example "dynamic_linknode.xml"
 * Now before continuing we must make sure you have installed the netanim tool
 * in your ns-allinone-3.25 directory go to the netanim directory as shown below
@@ -114,6 +114,10 @@ make
 * From here you can play with the lines of the canvas, nodes size, and other options by placing the mouse over the icons
 
 ## creating a new wifi mac model
+* Before starting this sections a few links for additional support/documentation
+* NS3 Documentation about creating a new model
+    * https://www.nsnam.org/docs/manual/html/new-models.html
+
 
 ## links
 * Netanim example for NS3
