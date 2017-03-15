@@ -119,7 +119,14 @@ make
     * https://www.nsnam.org/docs/manual/html/new-models.html
 * NS3 Documentation about mofifying the wifi model
     * https://www.nsnam.org/docs/models/html/wifi-design.html#modifying-wifi-model
-
+* Finally you can found also a little bit more of info at 
+```bash
+PathToYourNs3Distro/ns-allinone-3.25/ns-3.25/doc/build.txt
+```
+* As shown in the image below
+    * []!(https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build.png)
+    * Below also the link of the build.txt file of the ns3.25 allione distro
+    * https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build.txt
 
 
 ## links
