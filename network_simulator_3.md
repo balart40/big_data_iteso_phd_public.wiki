@@ -23,12 +23,6 @@
 <br\>
 <br\>
 <br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
 
 ## requirements
 * Operating System
