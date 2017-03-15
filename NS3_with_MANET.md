@@ -44,9 +44,9 @@
         * or 
         * ```./waf –run “manet­2015 ­­nodespacing=50 ­­pktsize=100 ­­packetrate=500” --vis```
 
-<br\>
-<br\> 
-<br\>
+<br/>
+<br/> 
+<br/>
 
 ## using netanim for ns3 simulations replay
 * When running the simulations you will see it on the PyViz visualizer as shown below
@@ -117,6 +117,9 @@ make
 * Before starting this sections a few links for additional support/documentation
 * NS3 Documentation about creating a new model
     * https://www.nsnam.org/docs/manual/html/new-models.html
+* NS3 Documentation about mofifying the wifi model
+    * https://www.nsnam.org/docs/models/html/wifi-design.html#modifying-wifi-model
+
 
 
 ## links
