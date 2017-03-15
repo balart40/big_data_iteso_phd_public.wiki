@@ -6,7 +6,6 @@
     * [Manets on NS3](https://github.com/balart40/big_data_iteso_phd_public/wiki/NS3_with_MANET)
     * [Links](#links)
     * [Acronyms](#acronyms)
-
 <br\>
 <br\>
 <br\>
