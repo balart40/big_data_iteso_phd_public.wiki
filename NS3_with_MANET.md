@@ -7,6 +7,7 @@
     * [Running the script](#running-the-script)
     * [Using Netanim to re-play NS3 simulation](#using-netanim-for-ns3-simulations-replay)
     * [Review of Basic Test template and dependencies step by step](https://github.com/balart40/big_data_iteso_phd_public/wiki/NS3-Arch-and-Test-Structure)
+    * [Creating a new Wifi MAC model](#creating-a-new-wifi-mac-model)
     * [Links](#links)
 
 <br/>
@@ -27,11 +28,11 @@
 ## basic manet template
 * Review it at the githubrepo: https://github.com/balart40/big_data_iteso_phd_public/blob/master/MANETs_on_NS3.cc
 
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 ## running the script
 * By language
@@ -112,6 +113,7 @@ make
 ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimsimreplay.png)
 * From here you can play with the lines of the canvas, nodes size, and other options by placing the mouse over the icons
 
+## creating a new wifi mac model
 
 ## links
 * Netanim example for NS3
