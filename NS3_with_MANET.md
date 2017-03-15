@@ -92,7 +92,6 @@ delete anim;
 * Now before continuing we must make sure you have installed the netanim tool
 * in your ns-allinone-3.25 directory go to the netanim directory as shown below
 ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/netanimone.png)
-*
 ```bash
 cd netanim-3.107
 ```
