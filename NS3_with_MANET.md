@@ -87,7 +87,9 @@ delete anim;
     * https://www.nsnam.org/doxygen/colors-link-description_8cc_source.html
     * Or if you have it already installed at:
         * ns-allinone-3.25/ns-3.25/src/netanim/examples/colors-link-description.cc
+
 <br/>
+
 * After you run the test you will find that a file was created in the case of this example "dynamic_linknode.xml"  
 * Now before continuing we must make sure you have installed the netanim tool  
 * in your ns-allinone-3.25 directory go to the netanim directory as shown below  
