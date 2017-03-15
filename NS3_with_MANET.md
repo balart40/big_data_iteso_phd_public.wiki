@@ -123,6 +123,8 @@ make
     * https://www.nsnam.org/docs/manual/html/new-models.html
 * NS3 Documentation about mofifying the wifi model
     * https://www.nsnam.org/docs/models/html/wifi-design.html#modifying-wifi-model
+* Module Modification pdf tutorial file from the "Mobile Wireless Networks" course of the University of California: Riverside
+    * http://www.cs.ucr.edu/~ycao009/Teaching_files/Module%20Modification.pdf
 * Finally you can found also a little bit more of info at 
 ```bash
 PathToYourNs3Distro/ns-allinone-3.25/ns-3.25/doc/build.txt
