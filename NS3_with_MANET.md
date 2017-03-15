@@ -9,21 +9,21 @@
     * [Review of Basic Test template and dependencies step by step](https://github.com/balart40/big_data_iteso_phd_public/wiki/NS3-Arch-and-Test-Structure)
     * [Links](#links)
 
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
-<br\>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
 ## basic manet template
 * Review it at the githubrepo: https://github.com/balart40/big_data_iteso_phd_public/blob/master/MANETs_on_NS3.cc
 
