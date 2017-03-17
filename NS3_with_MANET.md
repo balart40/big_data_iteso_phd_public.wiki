@@ -166,7 +166,37 @@ cp adhoc-wifi-mac.cc essoa-wifi-mac.cc
         * EssoaWifiMac::Enqueue (Ptr<const Packet> packet, Mac48Address to)
         * EssoaWifiMac::SetLinkUpCallback (Callback<void> linkUp)
         * EssoaWifiMac::Receive (Ptr<Packet> packet, const WifiMacHeader *hdr)
-Basically everything that had "Adhoc" prefix would change to "Essoa"
+* Basically everything that had "Adhoc" prefix would change to "Essoa"
+    * You can see how the files would end at the link shown below:
+    * https://github.com/balart40/big_data_iteso_phd_public/tree/master/modifyingModuleCreatingModel
+* Now you have your "new model" now NS3 needs to know it exist, for that, you should change in the aforementioned files important lines like
+    * NS_LOG_COMPONENT_DEFINE ("EssoaWifiMac");
+    * static TypeId tid = TypeId ("ns3::EssoaWifiMac")
+    * ifndef ESSOA_WIFI_MAC_H
+    * define ESSOA_WIFI_MAC_H
+* Also the compiler needs to know (the one you use with the command "./waf "
+* For that you need to go to the MODULE directory in this case wifi
+* That would be at: PATH_TO_YOUR_NS3_DISTRO/ns-allinone-3.25/ns-3.25/src/wifi/
+* There you will find a file used for the compilation **wscript**, you would need to open it and modify it
+* There you will "add" the *.cc files and the *.h you created so NS3 compile them
+* The *.h header files will be added at a section that begins with the following format
+´´´c++
+    headers = bld(features='ns3header')
+    headers.module = 'wifi'
+    headers.source = [
+´´´
+* ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_header_adding_section.png)
+* Adding headers
+* ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_header_adding.png)
+* You will add the *.cc file at the section that begins with the following format
+´´´c++
+def build(bld):
+    obj = bld.create_ns3_module('wifi', ['network', 'propagation', 'energy'])
+    obj.source = [
+´´´
+* ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_cc_adding_section.png)
+* You should add your *.cc file as shown below
+* ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_cc_adding.png)
 
 
 ## links
