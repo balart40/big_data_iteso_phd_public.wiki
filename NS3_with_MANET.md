@@ -197,7 +197,16 @@ def build(bld):
 * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_cc_adding_section.png)
 * You should add your *.cc file as shown below
 * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_cc_adding.png)
+* Before that go to your ns3 run directory and compile by using the waf command shown below
+* "cd" to PATH_TO_YOUR_NS3_DISTRO/ns-allinone-3.25/ns-3.25/src/wifi/
+* and type ./waf as shown below
+```bash
+./waf
+````
+* You should see that the compiler "grabs" your *.cc and *.h files and compiles them
+* Now finally to see everything works fine, use a test to change the adhoc mac and use your new mac and run it
 
+<br/>
 
 ## links
 * Netanim example for NS3
