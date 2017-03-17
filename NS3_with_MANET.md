@@ -149,6 +149,25 @@ cp adhoc-wifi-mac.cc essoa-wifi-mac.cc
 * For the new "essoa-wifi-mac*" files
     * replace all the name of the functions from adhocBLAH to essoaBLAH
         * meaning connstructors, destructors, etc.
+    * Change the functions of the in your new essoa-wifi-mac no match your new MAC (Essoa vs Adhoc=
+    * You would change for example the following functions
+        * AdhocWifiMac::GetTypeId
+        * AdhocWifiMac::AdhocWifiMac ()
+        * AdhocWifiMac::~AdhocWifiMac ()
+        * AdhocWifiMac::SetAddress (Mac48Address address)
+        * AdhocWifiMac::Enqueue (Ptr<const Packet> packet, Mac48Address to)
+        * AdhocWifiMac::SetLinkUpCallback (Callback<void> linkUp)
+        * AdhocWifiMac::Receive (Ptr<Packet> packet, const WifiMacHeader *hdr)
+    * For your new Essoa MAC as shown below
+        * EssoaWifiMac::GetTypeId
+        * EssoaWifiMac::EssoaWifiMac ()
+        * EssoaWifiMac::~EssoaWifiMac ()
+        * EssoaWifiMac::SetAddress (Mac48Address address)
+        * EssoaWifiMac::Enqueue (Ptr<const Packet> packet, Mac48Address to)
+        * EssoaWifiMac::SetLinkUpCallback (Callback<void> linkUp)
+        * EssoaWifiMac::Receive (Ptr<Packet> packet, const WifiMacHeader *hdr)
+Basically everything that had "Adhoc" prefix would change to "Essoa"
+
 
 ## links
 * Netanim example for NS3
