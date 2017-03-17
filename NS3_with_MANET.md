@@ -134,6 +134,21 @@ PathToYourNs3Distro/ns-allinone-3.25/ns-3.25/doc/build.txt
 * Below also the link of the build.txt file of the ns3.25-all-in-one distro
     * https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/build.txt
 
+<br/>
+
+* **Example:** Create a new MAC
+    * Will be a "copy-paste" of Adhoc
+    * Will have a different name
+* By this point you should know you will be creating a model in a module
+* Go to your <path_to_NS3>/ns-allinone-3.25/ns-3.25/src/wifi/model/ directory
+* Copy the adhoc-wifi-mac.h and adhoc-wifi-mac.cc with the new MAC model name as shown below
+```bash
+cp adhoc-wifi-mac.h essoa-wifi-mac.h
+cp adhoc-wifi-mac.cc essoa-wifi-mac.cc
+```
+* For the new "essoa-wifi-mac*" files
+    * replace all the name of the functions from adhocBLAH to essoaBLAH
+        * meaning connstructors, destructors, etc.
 
 ## links
 * Netanim example for NS3
