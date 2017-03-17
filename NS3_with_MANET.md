@@ -180,16 +180,16 @@ cp adhoc-wifi-mac.cc essoa-wifi-mac.cc
 * There you will find a file used for the compilation **wscript**, you would need to open it and modify it
 * There you will "add" the *.cc files and the *.h you created so NS3 compile them
 * The *.h header files will be added at a section that begins with the following format
-´´´c++
+´´´C++
     headers = bld(features='ns3header')
     headers.module = 'wifi'
     headers.source = [
 ´´´
 * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_header_adding_section.png)
-* Adding headers
+* You should add the header as shown below
 * ![](https://github.com/balart40/big_data_iteso_phd_public/blob/master/wikiImg/module_header_adding.png)
 * You will add the *.cc file at the section that begins with the following format
-´´´c++
+´´´C++
 def build(bld):
     obj = bld.create_ns3_module('wifi', ['network', 'propagation', 'energy'])
     obj.source = [
